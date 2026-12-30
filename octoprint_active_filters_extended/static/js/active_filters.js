@@ -37,10 +37,12 @@ $(function() {
 		}
 	}
 
-	OCTOPRINT_VIEWMODELS.push([
-		activeFiltersPluginViewModel, 
-		["terminalViewModel","settingsViewModel"],
-		[]
-	]);
+	OCTOPRINT_VIEWMODELS.push(
+		{
+			construct: activeFiltersPluginViewModel,
+			dependencies: ["terminalViewModel","settingsViewModel"],
+			elements: []
+		}
+	);
 });
 

@@ -1,1 +1,3 @@
-include README.md
+include README.mdrecursive-include octoprint_active_filters_extended/templates *
+recursive-include octoprint_active_filters_extended/translations *
+recursive-include octoprint_active_filters_extended/static *
